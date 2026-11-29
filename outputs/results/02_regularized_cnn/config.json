@@ -1,0 +1,21 @@
+{
+  "run_name": "02_regularized_cnn",
+  "description": "Baseline CNN + BatchNorm + Dropout + L2 + data augmentation",
+  "architecture": "[(Conv3x3-BN-ReLU)x2 - MaxPool2 - Dropout]x3 (32,64,128) - Dense256-BN-ReLU-Dropout0.5 - Dense10-softmax",
+  "regularization": "L2 1e-4, dropout 0.2/0.3/0.4/0.5, batchnorm",
+  "data_augmentation": "horizontal flip, translation 10%",
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "max_epochs": 200,
+  "early_stopping_patience": 15,
+  "loss": "sparse_categorical_crossentropy",
+  "total_params": 816938,
+  "trainable_params": 815530,
+  "epochs_trained": 43,
+  "best_epoch": 28,
+  "best_val_loss": 0.6825594305992126,
+  "best_val_accuracy": 0.854200005531311,
+  "train_seconds": 5882.2,
+  "model_file": "outputs/models/02_regularized_cnn.keras"
+}

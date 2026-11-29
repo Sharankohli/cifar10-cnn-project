@@ -64,10 +64,10 @@ Before the Colab session ends, download your notebook, `outputs/results/<run>/` 
 | Run | Owner | Status | Test accuracy |
 |---|---|---|---|
 | 01_baseline_cnn | Sharan | done | 71.1 % |
-| 02_regularized_cnn | Sharan | to do | |
+| 02_regularized_cnn | Sharan | done | 84.0 % |
 | 03_transfer_frozen | Xinyu | to do | |
 | 04_transfer_finetune | Xinyu | to do | |
 | 05_optimizer_sgd | Haoyu | to do | |
 
-Run 1 took ~70 s per epoch on a laptop CPU (15 min in total). Run 2 (augmentation, more epochs) will be slower;
+Run 1 took ~70 s per epoch on a laptop CPU (15 min in total); Run 2 took ~2 min per epoch (98 min, 43 epochs);
 transfer learning should run on Colab GPU.
