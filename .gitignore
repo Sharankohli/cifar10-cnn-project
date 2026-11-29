@@ -1,4 +1,2 @@
-# Trained models are large: share them via Google Drive, not git
-outputs/models/
 __pycache__/
 .ipynb_checkpoints/

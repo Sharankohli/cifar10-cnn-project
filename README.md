@@ -27,7 +27,7 @@ cifar10-cnn-project/
 ├── drafts/                 one or more draft notebooks per member
 ├── outputs/
 │   ├── results/<run>/      history.json + config.json   (committed to git)
-│   ├── models/<run>.keras  best model weights           (NOT in git -> shared Google Drive)
+│   ├── models/<run>.keras  best model weights           (committed to git, ~10 MB each)
 │   └── figures/            plots used in the slides
 └── slides/
 ```
@@ -49,12 +49,24 @@ pip install -r requirements.txt
 ```
 1. Copy `drafts/TEMPLATE_run.ipynb` to `drafts/<yourname>_<topic>.ipynb`.
 2. Build your model, train it, call `save_run(...)`.
-3. Commit your notebook + `outputs/results/<run>/` (`git pull` first, then `git push`).
-4. Upload `outputs/models/<run>.keras` to the shared Google Drive folder.
+3. Commit your notebook + `outputs/results/<run>/` + `outputs/models/<run>.keras` (`git pull` first, then `git push`).
 
 **On Google Colab** (recommended for transfer learning — free GPU): Runtime → Change runtime type → GPU, then in the first cell:
 ```python
 !git clone https://github.com/Sharankohli/cifar10-cnn-project.git
 %cd cifar10-cnn-project
 ```
-Before the Colab session ends, download `outputs/models/<run>.keras` and commit `outputs/results/<run>/`.
+Before the Colab session ends, download your notebook, `outputs/results/<run>/` and `outputs/models/<run>.keras`, then commit them from your laptop (or push from Colab with a GitHub token).
+
+## Status
+
+| Run | Owner | Status | Test accuracy |
+|---|---|---|---|
+| 01_baseline_cnn | Sharan | done | 71.1 % |
+| 02_regularized_cnn | Haoyu | to do | |
+| 03_transfer_frozen | Xinyu | to do | |
+| 04_transfer_finetune | Xinyu | to do | |
+| 05_optimizer_sgd | Haoyu | to do | |
+
+Run 1 took ~70 s per epoch on a laptop CPU (15 min in total). Run 2 (augmentation, more epochs) will be slower;
+transfer learning should run on Colab GPU.
