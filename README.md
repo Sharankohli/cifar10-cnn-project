@@ -1,6 +1,6 @@
 # CIFAR-10 Image Classification — CNN & Transfer Learning
 
-ESILV DIA — Neural Networks & Deep Learning short project (assigned 25 Nov 2026, presented 9 Dec 2026).
+ESILV DIA — Neural Networks & Deep Learning short project.
 
 **Team:** Sharan Raj JANAKIRAMAN · Haoyu SONG · Xinyu ZHU
 
@@ -23,7 +23,7 @@ transfer learning, compare at most 5 trainings, and analyse the best model.
 ```
 cifar10-cnn-project/
 ├── common.py               shared code: data split, callbacks, save/load, plots  (do not edit without telling Sharan)
-├── final_notebook.ipynb    merged final notebook (built on 5 Dec)
+├── final_notebook.ipynb    merged final notebook (built once all runs are pushed)
 ├── drafts/                 one or more draft notebooks per member
 ├── outputs/
 │   ├── results/<run>/      history.json + config.json   (committed to git)
@@ -53,7 +53,8 @@ pip install -r requirements.txt
 
 **On Google Colab** (recommended for transfer learning — free GPU): Runtime → Change runtime type → GPU, then in the first cell:
 ```python
-!git clone https://github.com/Sharankohli/cifar10-cnn-project.git
+TOKEN = "ghp_..."   # personal GitHub token with 'repo' scope (the repo is private) — never commit it
+!git clone https://{TOKEN}@github.com/Sharankohli/cifar10-cnn-project.git
 %cd cifar10-cnn-project
 ```
 Before the Colab session ends, download your notebook, `outputs/results/<run>/` and `outputs/models/<run>.keras`, then commit them from your laptop (or push from Colab with a GitHub token).
