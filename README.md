@@ -13,7 +13,7 @@ transfer learning, compare at most 5 trainings, and analyse the best model.
 | # | Run name | Description | Owner |
 |---|---|---|---|
 | 1 | `01_baseline_cnn` | Plain CNN, no regularization (shows overfitting) | Sharan |
-| 2 | `02_regularized_cnn` | Same CNN + BatchNorm, Dropout, L2, data augmentation | Haoyu |
+| 2 | `02_regularized_cnn` | Same CNN + BatchNorm, Dropout, L2, data augmentation | Sharan |
 | 3 | `03_transfer_frozen` | MobileNetV2 (ImageNet) frozen + new classifier head | Xinyu |
 | 4 | `04_transfer_finetune` | Run 3 with top layers unfrozen, small learning rate | Xinyu |
 | 5 | `05_optimizer_sgd` | Run 2 trained with SGD + momentum instead of Adam | Haoyu |
@@ -64,7 +64,7 @@ Before the Colab session ends, download your notebook, `outputs/results/<run>/` 
 | Run | Owner | Status | Test accuracy |
 |---|---|---|---|
 | 01_baseline_cnn | Sharan | done | 71.1 % |
-| 02_regularized_cnn | Haoyu | to do | |
+| 02_regularized_cnn | Sharan | to do | |
 | 03_transfer_frozen | Xinyu | to do | |
 | 04_transfer_finetune | Xinyu | to do | |
 | 05_optimizer_sgd | Haoyu | to do | |
