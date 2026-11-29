@@ -1,0 +1,21 @@
+{
+  "run_name": "01_baseline_cnn",
+  "description": "Baseline CNN, no regularization",
+  "architecture": "[(Conv3x3-ReLU)x2 - MaxPool2]x3 (32,64,128 filters) - Dense256-ReLU - Dense10-softmax",
+  "regularization": "none",
+  "data_augmentation": false,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "max_epochs": 200,
+  "early_stopping_patience": 10,
+  "loss": "sparse_categorical_crossentropy",
+  "total_params": 814122,
+  "trainable_params": 814122,
+  "epochs_trained": 13,
+  "best_epoch": 3,
+  "best_val_loss": 0.8186150789260864,
+  "best_val_accuracy": 0.7152000069618225,
+  "train_seconds": 928.8,
+  "model_file": "outputs/models/01_baseline_cnn.keras"
+}
