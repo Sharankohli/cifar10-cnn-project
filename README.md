@@ -53,11 +53,10 @@ pip install -r requirements.txt
 
 **On Google Colab** (recommended for transfer learning — free GPU): Runtime → Change runtime type → GPU, then in the first cell:
 ```python
-TOKEN = "ghp_..."   # personal GitHub token with 'repo' scope (the repo is private) — never commit it
-!git clone https://{TOKEN}@github.com/Sharankohli/cifar10-cnn-project.git
+!git clone https://github.com/Sharankohli/cifar10-cnn-project.git
 %cd cifar10-cnn-project
 ```
-Before the Colab session ends, download your notebook, `outputs/results/<run>/` and `outputs/models/<run>.keras`, then commit them from your laptop (or push from Colab with a GitHub token).
+Before the Colab session ends, download your notebook, `outputs/results/<run>/` and `outputs/models/<run>.keras`, then commit them from your laptop.
 
 ## Status
 
