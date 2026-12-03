@@ -1,0 +1,23 @@
+{
+  "run_name": "04_transfer_finetune",
+  "architecture": "Resize 96x96, horizontal flip, rescale to [-1, 1], MobileNetV2, GAP, dropout, softmax",
+  "regularization": "Dropout(0.2)",
+  "data_augmentation": true,
+  "description": "Fine-tune upper MobileNetV2 layers from the best Run 3 checkpoint",
+  "parent_run": "03_transfer_frozen",
+  "fine_tune_at": 100,
+  "optimizer": "adam",
+  "learning_rate": 1e-05,
+  "batch_size": 64,
+  "max_epochs": 200,
+  "early_stopping_patience": 10,
+  "loss": "sparse_categorical_crossentropy",
+  "total_params": 2270794,
+  "trainable_params": 1852426,
+  "epochs_trained": 19,
+  "best_epoch": 9,
+  "best_val_loss": 0.27417895197868347,
+  "best_val_accuracy": 0.9114000201225281,
+  "train_seconds": 324.1,
+  "model_file": "outputs/models/04_transfer_finetune.keras"
+}
