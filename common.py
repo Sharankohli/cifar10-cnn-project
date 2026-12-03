@@ -148,8 +148,15 @@ def load_config(run_name):
 
 
 def load_model(run_name):
-    """Load the best saved model of a run (needs outputs/models/<run>.keras)."""
-    return keras.models.load_model(model_path(run_name))
+    """Load the best saved model of a run (needs outputs/models/<run>.keras).
+
+    Models trained on a Colab GPU are saved with XLA compilation switched on. Running them with XLA
+    on a CPU gave wrong predictions (Run 3: 68 % instead of 87 % validation accuracy), so we
+    recompile without XLA. This only changes how predictions are computed, not the weights.
+    """
+    model = keras.models.load_model(model_path(run_name))
+    model.compile(loss="sparse_categorical_crossentropy", metrics=["accuracy"], jit_compile=False)
+    return model
 
 
 def list_runs():

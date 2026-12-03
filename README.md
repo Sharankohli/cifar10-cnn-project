@@ -64,9 +64,9 @@ Before the Colab session ends, download your notebook, `outputs/results/<run>/` 
 |---|---|---|---|
 | 01_baseline_cnn | Sharan | done | 71.1 % |
 | 02_regularized_cnn | Sharan | done | 84.0 % |
-| 03_transfer_frozen | Xinyu | to do | |
-| 04_transfer_finetune | Xinyu | to do | |
-| 05_optimizer_sgd | Haoyu | to do | |
+| 03_transfer_frozen | Xinyu | done | 85.9 % |
+| 04_transfer_finetune | Xinyu | done | **91.1 %** (best) |
+| 05_optimizer_sgd | Haoyu | done | 85.4 % |
 
 Run 1 took ~70 s per epoch on a laptop CPU (15 min in total); Run 2 took ~2 min per epoch (98 min, 43 epochs);
-transfer learning should run on Colab GPU.
+Runs 3 and 4 were trained on a Colab T4 GPU (3.5 and 5.4 min). Models saved on Colab need Keras >= 3.15 to load (see requirements.txt).
