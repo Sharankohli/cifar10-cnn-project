@@ -1,0 +1,21 @@
+{
+  "run_name": "03_transfer_frozen",
+  "description": "ImageNet MobileNetV2 with a frozen backbone",
+  "architecture": "Resize 96x96, horizontal flip, rescale to [-1, 1], MobileNetV2, GAP, dropout, softmax",
+  "regularization": "Dropout(0.2)",
+  "data_augmentation": true,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "max_epochs": 200,
+  "early_stopping_patience": 10,
+  "loss": "sparse_categorical_crossentropy",
+  "total_params": 2270794,
+  "trainable_params": 12810,
+  "epochs_trained": 18,
+  "best_epoch": 8,
+  "best_val_loss": 0.38697147369384766,
+  "best_val_accuracy": 0.8641999959945679,
+  "train_seconds": 212.0,
+  "model_file": "outputs/models/03_transfer_frozen.keras"
+}
